@@ -1,0 +1,96 @@
+{
+  "rows": {
+    "train": 67360,
+    "valid": 21175,
+    "test": 21986
+  },
+  "validation": {
+    "baseline": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.191,
+      "brier": 0.1547,
+      "precision_top20": 0.182,
+      "recall_top20": 0.19
+    },
+    "logistic_regression": {
+      "roc_auc": 0.672,
+      "pr_auc": 0.303,
+      "brier": 0.1485,
+      "precision_top20": 0.336,
+      "recall_top20": 0.352
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.734,
+      "pr_auc": 0.342,
+      "brier": 0.1393,
+      "precision_top20": 0.351,
+      "recall_top20": 0.368
+    }
+  },
+  "selected": "gradient_boosting",
+  "test": {
+    "roc_auc": 0.732,
+    "pr_auc": 0.339,
+    "brier": 0.1361,
+    "precision_top20": 0.35,
+    "recall_top20": 0.379
+  },
+  "test_no_show_rate": 0.185,
+  "test_baseline": {
+    "roc_auc": 0.5,
+    "pr_auc": 0.185,
+    "brier": 0.1513,
+    "precision_top20": 0.164,
+    "recall_top20": 0.177
+  },
+  "fairness": {
+    "gender": {
+      "F": {
+        "n": 14410,
+        "no_show_rate": 0.183,
+        "flag_rate": 0.201,
+        "roc_auc": 0.731
+      },
+      "M": {
+        "n": 7576,
+        "no_show_rate": 0.188,
+        "flag_rate": 0.197,
+        "roc_auc": 0.733
+      }
+    },
+    "welfare": {
+      "0": {
+        "n": 19858,
+        "no_show_rate": 0.183,
+        "flag_rate": 0.185,
+        "roc_auc": 0.728
+      },
+      "1": {
+        "n": 2128,
+        "no_show_rate": 0.202,
+        "flag_rate": 0.342,
+        "roc_auc": 0.763
+      }
+    },
+    "age_group": {
+      "18-59": {
+        "n": 12194,
+        "no_show_rate": 0.196,
+        "flag_rate": 0.216,
+        "roc_auc": 0.73
+      },
+      "60+": {
+        "n": 4357,
+        "no_show_rate": 0.135,
+        "flag_rate": 0.029,
+        "roc_auc": 0.664
+      },
+      "under 18": {
+        "n": 5435,
+        "no_show_rate": 0.201,
+        "flag_rate": 0.302,
+        "roc_auc": 0.732
+      }
+    }
+  }
+}
